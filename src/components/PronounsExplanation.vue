@@ -30,10 +30,64 @@
       прийменників і для підкреслення.
     </li>
   </ul>
+
+  <SectionSubheader id="pronouns-possessive">Присвійні займенники</SectionSubheader>
+  <PossessivePronounsTable />
+  <DemonstrativeRelativePronounsTable />
+  <ul class="list-disc pl-5">
+    <li>
+      Займенники {{ ' ' }}
+      <Gr class="text-blue-700 dark:text-blue-300" text="ὅδε" />
+      {{ ' ' }}= <em>цей</em> (про присутнє чи наступне),{{ ' ' }}
+      <Gr class="text-blue-700 dark:text-blue-300" text="οὗτος" />
+      {{ ' ' }}= <em>той</em> (про попереднє, вже сказане);{{ ' ' }}
+      <Gr class="text-blue-700 dark:text-blue-300" text="ἐκεῖνος" />,{{ ' ' }}
+      <Gr class="text-blue-700 dark:text-blue-300" text="-η" />,{{ ' ' }}
+      <Gr class="text-blue-700 dark:text-blue-300" text="-ο" />
+      {{ ' ' }}= <em>он той</em> (про віддалене = лат. <em>ille</em>) відмінюються як прикметники
+      трьох закінчень I та II відміни: лише наз. + зн. одн. сер. закінчується на {{ ' ' }}
+      <Gr class="text-blue-700 dark:text-blue-300" text="-ο" />.
+    </li>
+    <li>
+      Позиція вказівних займенників відрізняється від присвійних: {{ ' ' }}
+      <Gr text="ὅδε ὁ ἀνήρ" />
+      {{ ' ' }}або {{ ' ' }}<Gr text="ὁ ἀνὴρ ὅδε" />.
+    </li>
+    <li>
+      Іноді сюди зараховують і займенник {{ ' ' }}<Gr text="αὐτός, -ή, -ό" />, що має функції:
+      <ul class="mt-1 list-none pl-1">
+        <li>
+          – заступну (заступає особові та присвійні займенники 3-ї ос.): {{ ' ' }}
+          <Gr text="ἔχω αὐτήν" />
+          {{ ' ' }}
+          <em>маю її</em>,{{ ' ' }}
+          <Gr text="ὁ φίλος αὐτοῦ" />
+          {{ ' ' }}
+          <em>його друг</em>
+        </li>
+        <li>
+          – видільну (= <em>сам</em>; лат. <em>ipse</em>): {{ ' ' }}
+          <Gr text="αὐτὸς ὁ πατήρ" />
+          {{ ' ' }}чи {{ ' ' }}
+          <Gr text="ὁ πατὴρ αὐτός" />
+          {{ ' ' }}
+          <em>батько сам</em>
+        </li>
+        <li>
+          – ототожнювальну (= <em>той самий</em>): {{ ' ' }}
+          <Gr text="ὁ αὐτὸς ἀνήρ" />
+          {{ ' ' }}
+          <em>той самий чоловік</em>
+        </li>
+      </ul>
+    </li>
+  </ul>
 </template>
 
 <script setup lang="ts">
 import Gr from './GreekSpan.vue'
 import SectionSubheader from './SectionSubheader.vue'
 import PersonalPronounsTable from './PersonalPronounsTable.vue'
+import PossessivePronounsTable from './PossessivePronounsTable.vue'
+import DemonstrativeRelativePronounsTable from './DemonstrativeRelativePronounsTable.vue'
 </script>
