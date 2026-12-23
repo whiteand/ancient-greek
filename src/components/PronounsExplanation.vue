@@ -34,6 +34,10 @@
 
   <SectionSubheader id="pronouns-possessive">Присвійні займенники</SectionSubheader>
   <PossessivePronounsTable />
+  <p>
+    Зворотні приклади в таблиці наведено в знахідному відмінку, бо так кажуть про своє, коли власник
+    сам є підметом. Ці займенники відмінюються і в інших відмінках.
+  </p>
   <DemonstrativeRelativePronounsTable />
   <ul class="list-disc pl-5">
     <li>
