@@ -53,7 +53,12 @@ const ITEMS: TocItem[] = [
   {
     id: 'pronouns',
     title: 'Займенники',
-    children: [{ id: 'pronouns-personal', title: 'Особові займенники' }],
+    children: [
+      { id: 'pronouns-personal', title: 'Особові займенники' },
+      { id: 'pronouns-possessive', title: 'Присвійні займенники' },
+      { id: 'pronouns-demonstrative', title: 'Вказівні займенники' },
+      { id: 'pronouns-relative', title: 'Відносні займенники' },
+    ],
   },
   { id: 'prepositions', title: 'Прийменники' },
 ]
